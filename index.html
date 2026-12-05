@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Soumik Roy — AI/ML Engineer</title>
+<meta name="description" content="Soumik Roy — AI/ML engineer building models that help people see, hear and speak." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Space+Grotesk:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css?v=13" />
+</head>
+<body>
+
+<!-- ============ BOOT SEQUENCE ============ -->
+<div id="boot" aria-hidden="true">
+  <div class="boot-inner">
+    <div class="boot-lines" id="bootLines"></div>
+    <div class="boot-bar"><span id="bootFill"></span></div>
+    <div class="boot-hint">click to skip</div>
+  </div>
+</div>
+
+<!-- custom cursor -->
+<div class="cursor-dot" id="cDot"></div>
+<div class="cursor-ring" id="cRing"><span id="cLabel"></span></div>
+
+<div class="aurora"></div>
+<div class="grain"></div>
+
+<!-- scroll progress + layer rail -->
+<div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+<nav class="rail" id="rail" aria-label="Sections"></nav>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <a href="#top" class="logo" data-cursor="home"><span class="logo-mark">SR</span><span class="logo-dot"></span></a>
+  <nav class="nav-links">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#research">Research</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="kbd-btn" id="openPalette" data-cursor="menu"><span>Command</span><kbd>Ctrl</kbd><kbd>K</kbd></button>
+</header>
+
+<!-- ============ EPOCH HUD ============ -->
+<aside class="hud" id="hud" aria-hidden="true">
+  <canvas id="lossSpark" width="120" height="34"></canvas>
+  <div class="hud-text">
+    <div><b>EPOCH</b> <span id="hEpoch">000</span>/100</div>
+    <div>loss <span id="hLoss">2.300</span> · acc <span id="hAcc">0.0</span>%</div>
+  </div>
+</aside>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <canvas id="net"></canvas>
+  <div class="hero-grid"></div>
+
+  <div class="hero-corner tl mono">
+    <div>MODEL: soumik-roy.v2026</div>
+    <div>STATUS: <span class="live">● online</span></div>
+  </div>
+  <div class="hero-corner tr mono">
+    <div>12.97° N · 79.16° E</div>
+    <div>IST <span id="clock">--:--:--</span></div>
+  </div>
+
+  <div class="hero-content">
+    <p class="kicker mono"><span class="pulse"></span> AI / ML ENGINEER · VIT '26 · OPEN TO ROLES</p>
+    <h1 class="hero-name">
+      <span class="line" data-scramble>SOUMIK</span>
+      <span class="line outline" data-scramble>ROY</span>
+    </h1>
+    <p class="hero-sub">
+      I build models that help people
+      <span class="rotator"><span id="rotWord">see</span></span><br />
+      sign language → speech, cameras → navigation, data → diagnosis.
+    </p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn primary magnetic" data-cursor="view">See my work <span>→</span></a>
+      <button class="btn ghost magnetic" id="heroChat" data-cursor="chat">Ask E.D.E.N <span>✦</span></button>
+    </div>
+  </div>
+
+  <div class="hero-foot mono">
+    <span>click anywhere to fire a forward pass</span>
+    <span class="scroll-cue">scroll to train <i></i></span>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Computer Vision</span><b>✦</b><span>Sign Language AI</span><b>✦</b><span>LLM Chatbots</span><b>✦</b><span>Transformers</span><b>✦</b><span>Healthcare ML</span><b>✦</b><span>Full-Stack</span><b>✦</b>
+    <span>Computer Vision</span><b>✦</b><span>Sign Language AI</span><b>✦</b><span>LLM Chatbots</span><b>✦</b><span>Transformers</span><b>✦</b><span>Healthcare ML</span><b>✦</b><span>Full-Stack</span><b>✦</b>
+  </div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section class="section" id="about">
+  <div class="sec-head reveal">
+    <span class="sec-idx mono">01</span>
+    <span class="sec-tag mono">// input_layer</span>
+    <h2 data-scramble>About</h2>
+  </div>
+
+  <div class="about-grid">
+    <!-- PHOTO: save your picture as "photo.jpg" in this folder (portrait works best) -->
+    <figure class="id-card reveal">
+      <div class="id-photo tilt">
+        <img src="photo.jpg?v=1" alt="Soumik Roy" draggable="false" oncontextmenu="return false" width="900" height="1159" loading="lazy" onerror="this.closest('.id-photo').classList.add('empty')" />
+        <div class="id-fallback"><b>SR</b><small class="mono">add photo.jpg to the folder</small></div>
+        <div class="id-box face"><span class="mono">soumik.roy 0.99</span></div>
+        <div class="id-box phone"><span class="mono">cell phone 0.98</span></div>
+        <i class="id-corner tl"></i><i class="id-corner tr"></i><i class="id-corner bl"></i><i class="id-corner br"></i>
+      </div>
+      <figcaption class="id-meta mono">
+        <span>ID · SR-2026</span><span class="ok">● verified</span>
+        <span>AI / ML ENGINEER</span><span>VELLORE, IN</span>
+      </figcaption>
+    </figure>
+
+    <div class="about-text reveal">
+      <p class="big">
+        I'm Soumik, an <em>AI/ML engineer</em> who likes AI that reaches real people.
+      </p>
+      <p>
+        I just finished my B.Tech in Artificial Intelligence &amp; Machine Learning at
+        <strong>Vellore Institute of Technology</strong> (CGPA 8.97). I've built sign-language recognition for rural
+        Hindi speakers, obstacle detection for the visually impaired, and LLM chatbots for startups.
+        I've also published research with Springer Nature and Cambridge Scholars.
+      </p>
+      <p>
+        Outside the lab, I founded <strong>Eureka Club</strong>, a 100+ member R&amp;D community that helped
+        publish 7+ research papers.
+      </p>
+    </div>
+  </div>
+
+  <div class="stats reveal">
+      <div class="stat"><div class="stat-num" data-count="8.97" data-dec="2">0</div><div class="stat-lbl">CGPA at VIT</div></div>
+      <div class="stat"><div class="stat-num"><span>#</span><span data-count="2">0</span></div><div class="stat-lbl">of 1,500+ teams · AWS ML Ascend</div></div>
+      <div class="stat"><div class="stat-num"><span>Top </span><span data-count="100">0</span></div><div class="stat-lbl">of 30,000+ · Amazon ML Challenge</div></div>
+      <div class="stat"><div class="stat-num"><span data-count="94.5" data-dec="1">0</span><span>%</span></div><div class="stat-lbl">sign-language model accuracy</div></div>
+      <div class="stat"><div class="stat-num"><span data-count="2">0</span></div><div class="stat-lbl">published papers</div></div>
+      <div class="stat"><div class="stat-num"><span data-count="100">0</span><span>+</span></div><div class="stat-lbl">club members led</div></div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="section" id="experience">
+  <div class="sec-head reveal">
+    <span class="sec-idx mono">02</span>
+    <span class="sec-tag mono">// hidden_layers</span>
+    <h2 data-scramble>Experience</h2>
+  </div>
+
+  <div class="timeline" id="timeline">
+    <div class="tl-line"><span id="tlFill"></span></div>
+
+    <article class="tl-item current reveal">
+      <div class="tl-node"></div>
+      <div class="tl-date mono">Oct 2025 — Present</div>
+      <div class="tl-card spot">
+        <div class="tl-badges mono"><span class="live-badge"><i></i>current</span><span>startup</span></div>
+        <h3>ML Engineer</h3>
+        <div class="tl-org">Qwiiksy · also leading the business side</div>
+        <ul>
+          <li>Creating <b>ML models in Python</b> and integrating them into the product.</li>
+          <li>Building the product interface with <b>React &amp; TypeScript</b>.</li>
+          <li>Leading the <b>business side</b> of the startup alongside engineering.</li>
+        </ul>
+        <div class="tags"><span>Python</span><span>ML Models</span><span>Model Integration</span><span>React</span><span>TypeScript</span><span>Business Lead</span></div>
+      </div>
+    </article>
+
+    <article class="tl-item reveal">
+      <div class="tl-node"></div>
+      <div class="tl-date mono">Oct 2025 — Apr 2026</div>
+      <div class="tl-card spot">
+        <h3>Machine Learning Intern</h3>
+        <div class="tl-org">Veup Technologies</div>
+        <ul>
+          <li>Built ML-driven features and an <b>LLM-powered chatbot</b> with LangChain and modern language models.</li>
+          <li>Shipped responsive front-ends in <b>React Native, TypeScript &amp; Tailwind</b>, and helped on the Node.js / REST back-end.</li>
+          <li>Added <b>Typesense</b> for fast search and autocomplete.</li>
+        </ul>
+        <div class="tags"><span>LangChain</span><span>LLMs</span><span>React Native</span><span>TypeScript</span><span>Node.js</span><span>Typesense</span></div>
+      </div>
+    </article>
+
+    <article class="tl-item reveal">
+      <div class="tl-node"></div>
+      <div class="tl-date mono">Jul 2025 — Oct 2025</div>
+      <div class="tl-card spot">
+        <h3>Software Developer Intern</h3>
+        <div class="tl-org">EnerQuest Solutions</div>
+        <div class="deltas">
+          <div><b>+35%</b><span>user engagement</span></div>
+          <div><b>+40%</b><span>performance</span></div>
+          <div><b>+25%</b><span>SEO</span></div>
+        </div>
+        <ul>
+          <li>Architected a responsive <b>React + TypeScript</b> front-end with Tailwind CSS.</li>
+          <li>Engineered an <b>Express.js REST back-end</b> with a Transformer-based NLP chatbot.</li>
+        </ul>
+        <div class="tags"><span>React</span><span>TypeScript</span><span>Express</span><span>Transformers</span><span>NLP</span></div>
+      </div>
+    </article>
+
+    <article class="tl-item reveal">
+      <div class="tl-node"></div>
+      <div class="tl-date mono">Sep 2022 — Oct 2026</div>
+      <div class="tl-card spot">
+        <h3>B.Tech, AI &amp; Machine Learning</h3>
+        <div class="tl-org">Vellore Institute of Technology · CGPA 8.97</div>
+        <ul>
+          <li><b>Founder, Eureka Club</b>: R&amp;D club of 100+ members; helped publish 7+ papers for students &amp; faculty.</li>
+          <li><b>Core Tech Team, IoT Club</b>: built the official club website and IoT prototypes with a 5-member team.</li>
+        </ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="section" id="projects">
+  <div class="sec-head reveal">
+    <span class="sec-idx mono">03</span>
+    <span class="sec-tag mono">// inference</span>
+    <h2 data-scramble>Projects</h2>
+  </div>
+
+  <!-- Divya-Drishti -->
+  <article class="proj reveal">
+    <div class="proj-visual tilt spot">
+      <div class="yolo" id="yolo">
+        <svg viewBox="0 0 400 250" preserveAspectRatio="none" class="yolo-scene">
+          <defs>
+            <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#3df0ff" stop-opacity="0" />
+              <stop offset="1" stop-color="#3df0ff" stop-opacity=".25" />
+            </linearGradient>
+          </defs>
+          <g stroke="#3df0ff" stroke-opacity=".18" fill="none">
+            <line x1="200" y1="120" x2="-100" y2="250"/><line x1="200" y1="120" x2="40" y2="250"/>
+            <line x1="200" y1="120" x2="140" y2="250"/><line x1="200" y1="120" x2="260" y2="250"/>
+            <line x1="200" y1="120" x2="360" y2="250"/><line x1="200" y1="120" x2="500" y2="250"/>
+            <line x1="0" y1="140" x2="400" y2="140"/><line x1="0" y1="165" x2="400" y2="165"/>
+            <line x1="0" y1="200" x2="400" y2="200"/>
+          </g>
+          <rect x="0" y="120" width="400" height="130" fill="url(#floor)"/>
+          <g class="obj" fill="rgba(232,236,241,.06)" stroke="rgba(232,236,241,.55)" stroke-width="1.4">
+            <circle cx="85" cy="82" r="14"/>
+            <rect x="68" y="100" width="34" height="78" rx="12"/>
+            <line x1="76" y1="178" x2="72" y2="222"/><line x1="94" y1="178" x2="98" y2="222"/>
+            <path d="M182 150 h50 v30 h-50 z M184 180 v40 M230 180 v40 M182 150 v-40 h6 v40"/>
+            <rect x="296" y="36" width="12" height="186" rx="3"/>
+            <path d="M318 226 h78 M330 226 v-12 h66 M342 214 v-12 h54 M354 202 v-12 h42 M366 190 v-12 h30"/>
+          </g>
+        </svg>
+        <div class="scanline"></div>
+        <div class="bbox" id="bbox"><span id="bboxLbl">person 0.97</span></div>
+        <div class="yolo-hud mono">
+          <span>YOLOv5 · live</span>
+          <span id="yoloVoice">🔊 "person on your left, 2 meters"</span>
+        </div>
+      </div>
+    </div>
+    <div class="proj-info">
+      <div class="proj-meta mono"><span>01</span> Aug — Oct 2025 · accessibility</div>
+      <h3>Divya-Drishti</h3>
+      <p class="proj-lede">An AI-powered assistive website that gives a voice to the hearing-impaired and helps the visually impaired get around.</p>
+      <ul class="proj-points">
+        <li><b>Gesture → speech:</b> real-time multilingual sign-language detection with Python, OpenCV &amp; MediaPipe, read out loud across varied lighting.</li>
+        <li><b>Smart navigation:</b> YOLOv5 obstacle detection that tells you the direction, plus an SOS system that broadcasts GPS via Twilio, OpenCage &amp; Mapbox.</li>
+      </ul>
+      <div class="rings">
+        <div class="ring" data-val="91"><svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="26"/><circle class="arc" cx="30" cy="30" r="26"/></svg><b>91%</b><span>sign accuracy</span></div>
+        <div class="ring" data-val="96"><svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="26"/><circle class="arc" cx="30" cy="30" r="26"/></svg><b>96%</b><span>obstacle precision</span></div>
+        <div class="ring" data-val="99"><svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="26"/><circle class="arc" cx="30" cy="30" r="26"/></svg><b>99%</b><span>SOS reliability</span></div>
+      </div>
+      <div class="tags"><span>Python</span><span>OpenCV</span><span>MediaPipe</span><span>YOLOv5</span><span>Twilio</span><span>Mapbox</span></div>
+    </div>
+  </article>
+
+  <!-- Hasth-Akshar -->
+  <article class="proj reverse reveal">
+    <div class="proj-visual tilt spot">
+      <div class="hand-wrap">
+        <canvas id="hand"></canvas>
+        <div class="hand-pred">
+          <div class="mono hp-lbl">PREDICTION</div>
+          <div class="hp-char" id="hpChar">अ</div>
+          <div class="hp-conf mono"><span id="hpConf">0.96</span> conf</div>
+          <div class="hp-bar"><i id="hpBar"></i></div>
+        </div>
+        <div class="yolo-hud mono"><span>MediaPipe · 21 landmarks → LSTM</span><span>demo visualisation</span></div>
+      </div>
+    </div>
+    <div class="proj-info">
+      <div class="proj-meta mono"><span>02</span> Dec 2024 — Mar 2025 · regional AI</div>
+      <h3>Hasth-Akshar</h3>
+      <p class="proj-lede">Sign-language detection for <em>Devanagari</em>, built for rural Hindi-speaking communities that had almost no assistive tools.</p>
+      <ul class="proj-points">
+        <li><b>MediaPipe + LSTM</b> networks turn hand gestures into Devanagari text and speech.</li>
+        <li>Collected a custom dataset of <b>1,000+ gesture samples</b> and used Stickman Analysis so it runs on <b>low-resource hardware</b>.</li>
+      </ul>
+      <div class="rings">
+        <div class="ring" data-val="94.5"><svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="26"/><circle class="arc" cx="30" cy="30" r="26"/></svg><b>94.5%</b><span>accuracy</span></div>
+        <div class="ring big-num"><b>1K+</b><span>custom samples</span></div>
+      </div>
+      <div class="tags"><span>TensorFlow</span><span>LSTM</span><span>MediaPipe</span><span>OpenCV</span></div>
+    </div>
+  </article>
+</section>
+
+<!-- ============ RESEARCH ============ -->
+<section class="section" id="research">
+  <div class="sec-head reveal">
+    <span class="sec-idx mono">04</span>
+    <span class="sec-tag mono">// published_weights</span>
+    <h2 data-scramble>Research</h2>
+  </div>
+
+  <div class="papers">
+    <article class="paper spot tilt reveal">
+      <div class="paper-top mono"><span class="pub springer">Springer Nature</span><span>2023 · ANTIC 2024</span></div>
+      <h3>Immunyx</h3>
+      <p class="paper-sub title">"Vaccine Sentiment Analysis: A Twitter Study Using NLP and ML Approach"</p>
+      <p class="paper-cite mono">Communications in Computer and Information Science, vol 2334</p>
+      <div class="paper-art sentiment"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <a class="paper-link mono" href="https://link.springer.com/chapter/10.1007/978-3-031-83790-6_18" target="_blank" rel="noopener" data-cursor="read">Read on Springer <span>↗</span></a>
+    </article>
+
+    <article class="paper spot tilt reveal">
+      <div class="paper-top mono"><span class="pub cambridge">Cambridge Scholars</span><span>2025 — 2026</span></div>
+      <h3>OncoSynth</h3>
+      <p class="paper-sub title">"Evaluation of Synthetic Data Generation Using CTGAN for Breast Cancer Classification"</p>
+      <p class="paper-cite mono">Generative AI &amp; LLMs for Smart Healthcare Applications · p. 143</p>
+      <div class="paper-art cells"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <a class="paper-link mono" href="https://books.google.co.in/books?id=tByyEQAAQBAJ&amp;pg=PA143" target="_blank" rel="noopener" data-cursor="read">Read on Google Books <span>↗</span></a>
+    </article>
+
+    <article class="paper spot tilt reveal">
+      <div class="paper-top mono"><span class="pub ongoing">● Ongoing</span><span>Feb 2026 — now</span></div>
+      <h3>CardioX</h3>
+      <p class="paper-sub">Heart syndrome prediction with Boruta + TabTransformer</p>
+      <p class="paper-cite mono">87% accuracy · 0.86 F1 · beats deep-learning baselines</p>
+      <svg class="paper-art ecg" viewBox="0 0 300 60" preserveAspectRatio="none">
+        <path d="M0 30 H60 L70 30 L78 10 L86 50 L94 22 L100 30 H160 L170 30 L178 6 L186 54 L194 20 L200 30 H260 L270 30 L278 12 L286 48 L294 24 L300 30"/>
+      </svg>
+      <span class="paper-link mono pending">Paper in progress</span>
+    </article>
+  </div>
+</section>
+
+<!-- ============ ACHIEVEMENTS ============ -->
+<section class="section" id="wins">
+  <div class="sec-head reveal">
+    <span class="sec-idx mono">05</span>
+    <span class="sec-tag mono">// leaderboard</span>
+    <h2 data-scramble>Wins</h2>
+  </div>
+
+  <div class="board reveal">
+    <div class="board-row head mono"><span>RANK</span><span>COMPETITION</span><span>FIELD</span><span>PERCENTILE</span></div>
+    <div class="board-row">
+      <span class="rank gold">#2</span>
+      <span><b>Zelestra × AWS ML Ascend Challenge 2025</b><small>1st Runner-Up · ensemble ML pipeline quantifying variance in solar power forecasting, plus an industrial report</small></span>
+      <span class="mono">1,500+ teams</span>
+      <span class="pct"><i style="--w:99.9%"></i><em class="mono">top 0.13%</em></span>
+    </div>
+    <div class="board-row">
+      <span class="rank">100</span>
+      <span><b>Amazon ML Challenge 2025</b><small>Top 100 nationwide · minimised SMAPE with custom model optimisation &amp; ensembles</small></span>
+      <span class="mono">30,000+ teams</span>
+      <span class="pct"><i style="--w:99.7%"></i><em class="mono">top 0.33%</em></span>
+    </div>
+    <div class="board-row">
+      <span class="rank">FIN</span>
+      <span><b>Jatayu Season 5 · Virtusa</b><small>Finalist · built TradeDocAI, which audits both parties' emails and auto-fills legal forms</small></span>
+      <span class="mono">hackathon</span>
+      <span class="pct"><i style="--w:92%"></i><em class="mono">finalist</em></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="section" id="skills">
+  <div class="sec-head reveal">
+    <span class="sec-idx mono">06</span>
+    <span class="sec-tag mono">// parameters</span>
+    <h2 data-scramble>Stack</h2>
+  </div>
+
+  <div class="stack reveal">
+    <div class="stack-col spot">
+      <div class="stack-h mono">tensor[0] · AI / ML</div>
+      <div class="chips"><span>PyTorch</span><span>TensorFlow</span><span>Keras</span><span>Hugging Face</span><span>Scikit-learn</span><span>OpenCV</span><span>MediaPipe</span><span>YOLOv5</span><span>LangChain</span><span>Transformers</span><span>LSTM</span></div>
+    </div>
+    <div class="stack-col spot">
+      <div class="stack-h mono">tensor[1] · languages</div>
+      <div class="chips"><span>Python</span><span>Java</span><span>JavaScript</span><span>TypeScript</span><span>MySQL</span></div>
+    </div>
+    <div class="stack-col spot">
+      <div class="stack-h mono">tensor[2] · build &amp; ship</div>
+      <div class="chips"><span>React</span><span>React Native</span><span>Node.js</span><span>Express</span><span>Tailwind</span><span>REST APIs</span><span>Typesense</span></div>
+    </div>
+    <div class="stack-col spot">
+      <div class="stack-h mono">tensor[3] · data &amp; cloud</div>
+      <div class="chips"><span>AWS</span><span>Power BI</span><span>Tableau</span><span>Git</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section contact" id="contact">
+  <div class="sec-head reveal">
+    <span class="sec-idx mono">07</span>
+    <span class="sec-tag mono">// output_layer</span>
+  </div>
+  <h2 class="contact-big reveal">Let's build<br /><span class="grad">something intelligent.</span></h2>
+  <div class="contact-row reveal">
+    <button class="email-btn magnetic" id="copyEmail" data-cursor="copy">
+      <span class="mono">me.soumikr@gmail.com</span>
+      <i id="copyState">copy</i>
+    </button>
+    <div class="socials">
+      <a class="magnetic" data-link="linkedin" target="_blank" rel="noopener" data-cursor="open">LinkedIn ↗</a>
+      <a class="magnetic" data-link="github" target="_blank" rel="noopener" data-cursor="open">GitHub ↗</a>
+      <a class="magnetic" data-link="resume" data-cursor="open">Request résumé ✉</a>
+    </div>
+  </div>
+</section>
+
+<footer class="foot mono">
+  <span>© 2026 Soumik Roy</span>
+  <span>training complete · thanks for the forward pass</span>
+  <span>Press <kbd>Ctrl</kbd><kbd>K</kbd></span>
+</footer>
+
+</main>
+
+<!-- ============ COMMAND PALETTE ============ -->
+<div class="palette" id="palette" aria-hidden="true">
+  <div class="palette-box">
+    <input id="palInput" placeholder="Type a command or search…" autocomplete="off" />
+    <ul id="palList" data-lenis-prevent></ul>
+    <div class="palette-foot mono"><span>↑↓ navigate</span><span>↵ select</span><span>esc close</span></div>
+  </div>
+</div>
+
+<!-- ============ SOUMIK GPT ============ -->
+<button class="chat-orb" id="chatOrb" aria-label="Open E.D.E.N" data-cursor="chat">
+  <span class="core"><span class="core-bars"><i></i><i></i><i></i><i></i></span></span>
+  <span class="orb-label"><b><span class="when-closed">Ask E.D.E.N</span><span class="when-open">Close chat</span></b><small class="mono"><i></i>AI assistant · online</small></span>
+</button>
+<div class="chat" id="chat" aria-hidden="true">
+  <div class="chat-head">
+    <div class="chat-id"><span class="core sm"><span class="core-bars"><i></i><i></i><i></i><i></i></span></span><div><b>E.D.E.N</b><small class="mono"><i></i>online · trained on Soumik's CV</small></div></div>
+    <button id="chatClose" aria-label="Close">✕</button>
+  </div>
+  <div class="chat-body" id="chatBody" data-lenis-prevent></div>
+  <div class="chat-sugg" id="chatSugg"></div>
+  <form class="chat-input" id="chatForm">
+    <input id="chatInput" placeholder="Ask about projects, research, hiring…" autocomplete="off" />
+    <button type="submit">↑</button>
+  </form>
+</div>
+
+<script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js" integrity="sha384-eD5ubmuCcvTdCADWuSchJYE7wcj2nzNr0itbrh6w/KJyBiltSZ8w3VFRBSWu5YQ8" crossorigin="anonymous"></script>
+<script src="script.js?v=15"></script>
+</body>
+</html>
