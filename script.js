@@ -60,7 +60,7 @@ function scramble(el, duration = 900) {
   const bootEl = $("#boot");
   const lines = [
     "> loading soumik-roy.v2026 …",
-    "> weights: vit_btech_aiml.ckpt  [cgpa 8.97]  ✓",
+    "> weights: vit_btech_aiml.ckpt  ✓",
     "> modules: vision · nlp · healthcare  ✓",
     "> citations: springer · cambridge  ✓",
     "> compiling curiosity …  ✓",
@@ -502,8 +502,10 @@ const chat = (function () {
       a: "AI/ML: PyTorch, TensorFlow, Keras, Hugging Face, scikit-learn, OpenCV, MediaPipe, YOLOv5, LangChain.\nCode: Python, Java, JavaScript/TypeScript, MySQL.\nShip: React, React Native, Node.js, Express, AWS, Power BI, Tableau, Git." },
     { k: ["award", "achievement", "win", "won", "hackathon", "rank", "amazon", "aws", "competition"],
       a: "🏆 #2 of 1,500+ teams at the Zelestra × AWS ML Ascend Challenge 2025\n🏆 Top 100 of 30,000+ teams at the Amazon ML Challenge 2025\n🏆 Finalist at Jatayu S5 (Virtusa) with TradeDocAI, an AI legal-form auditor" },
-    { k: ["education", "college", "university", "vit", "cgpa", "gpa", "degree", "study"],
-      a: "B.Tech in AI & Machine Learning at Vellore Institute of Technology (2022–2026), CGPA 8.97/10. He also founded Eureka Club (100+ members, 7+ papers) and was on the IoT Club core tech team." },
+    { k: ["education", "college", "university", "vit", "degree", "study"],
+      a: "B.Tech in AI & Machine Learning at VIT (2022–2026). He also founded Eureka Club (100+ members, 7+ papers) and was on the IoT Club core tech team." },
+    { k: ["location", "based", "where", "city", "live", "bengaluru", "bangalore", "relocate", "remote"],
+      a: "📍 Soumik is based in Bengaluru, India, and is open to on-site, hybrid or remote AI/ML roles." },
     { k: ["hire", "contact", "email", "reach", "available", "job offer", "role", "mail", "linkedin", "github", "social"],
       a: `Soumik is open to AI/ML engineering roles. 🚀\nEmail: ${EMAIL}\nLinkedIn: linkedin.com/in/mesoumikr\nGitHub: github.com/Soumik-R\nOr scroll to the contact section; the email button copies the address in one click.` },
     { k: ["eden", "bot", "assistant", "your name", "are you"],
